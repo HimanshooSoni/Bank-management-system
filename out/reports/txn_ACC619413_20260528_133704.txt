@@ -1,0 +1,5 @@
+TRANSACTION LOG FOR: ACC619413
+────────────────────────────────────────────────────────────────────────────────
+TXN#20F35453 | WITHDRAWAL   | SUCCESS    | $   750.00 | Bal: $  5250.00 | 2026-05-28 | Cash withdrawal
+TXN#EAEB201A | WITHDRAWAL   | SUCCESS    | $  1000.00 | Bal: $  6000.00 | 2026-05-28 | Cash withdrawal
+TXN#3EF09457 | DEPOSIT      | SUCCESS    | $  2000.00 | Bal: $  7000.00 | 2026-05-28 | Cash deposit

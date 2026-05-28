@@ -1,0 +1,5 @@
+TRANSACTION LOG FOR: ACC319778
+────────────────────────────────────────────────────────────────────────────────
+TXN#413D83DC | WITHDRAWAL   | SUCCESS    | $   750.00 | Bal: $  5250.00 | 2026-05-26 | Cash withdrawal
+TXN#33AD68B3 | WITHDRAWAL   | SUCCESS    | $  1000.00 | Bal: $  6000.00 | 2026-05-26 | Cash withdrawal
+TXN#7E0FFCBF | DEPOSIT      | SUCCESS    | $  2000.00 | Bal: $  7000.00 | 2026-05-26 | Cash deposit

@@ -1,0 +1,5 @@
+TRANSACTION LOG FOR: ACC484579
+────────────────────────────────────────────────────────────────────────────────
+TXN#88106D98 | WITHDRAWAL   | SUCCESS    | $   750.00 | Bal: $  5250.00 | 2026-05-26 | Cash withdrawal
+TXN#766CB6A3 | WITHDRAWAL   | SUCCESS    | $  1000.00 | Bal: $  6000.00 | 2026-05-26 | Cash withdrawal
+TXN#39E7F582 | DEPOSIT      | SUCCESS    | $  2000.00 | Bal: $  7000.00 | 2026-05-26 | Cash deposit
